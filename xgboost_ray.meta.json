@@ -1,0 +1,26 @@
+{
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "يكسامبليس_إنشاء_تيست_بيانات_مين",
+   "path": "examples.create_test_data.main"
+  }
+ ],
+ "words_after": 20,
+ "funcs": 17,
+ "consts": 3,
+ "import_modules": [
+  "examples",
+  "examples.higgs",
+  "examples.readme",
+  "examples.readme_sklearn_api",
+  "examples.simple",
+  "examples.simple_dask",
+  "examples.simple_modin",
+  "examples.simple_objectstore",
+  "examples.simple_partitioned",
+  "examples.simple_predict",
+  "examples.simple_ray_dataset",
+  "examples.simple_tune",
+  "examples.train_on_test_data"
+ ]
+}
