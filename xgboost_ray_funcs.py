@@ -9,7 +9,6 @@ Python كامل. كل عنصر يشير إلى كائن Python حقيقي في �
 import re
 
 XGBOOST_RAY_FUNCS = {
-    "يكسامبليس_إنشاء_تيست_بيانات_مين": "examples.create_test_data.main",
     "يكسامبليس_ترين_عند_تيست_بيانات_مين": "examples.train_on_test_data.main",
     "يكسامبليس_ريدم_ريدم_بريديكت": "examples.readme.readme_predict",
     "يكسامبليس_ريدم_ريدم_تون": "examples.readme.readme_tune",
@@ -35,7 +34,7 @@ XGBOOST_RAY_CONSTS = {
     "يكسامبليس_هيجس_فيلينام_CSV": "examples.higgs.FILENAME_CSV",
 }
 
-IMPORT_MODULES = ['examples', 'examples.create_test_data', 'examples.higgs', 'examples.readme', 'examples.readme_sklearn_api', 'examples.simple', 'examples.simple_dask', 'examples.simple_modin', 'examples.simple_objectstore', 'examples.simple_partitioned', 'examples.simple_predict', 'examples.simple_ray_dataset', 'examples.simple_tune', 'examples.train_on_test_data']
+IMPORT_MODULES = ["examples", "examples.higgs", "examples.readme", "examples.readme_sklearn_api", "examples.simple", "examples.simple_dask", "examples.simple_modin", "examples.simple_objectstore", "examples.simple_partitioned", "examples.simple_predict", "examples.simple_ray_dataset", "examples.simple_tune", "examples.train_on_test_data"]
 IMPORT_CHECK = r"(?<![\w.])(?:examples)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
