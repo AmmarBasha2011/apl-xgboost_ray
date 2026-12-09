@@ -1,20 +1,20 @@
 {
-  "name": "xgboost_ray",
-  "package": "xgboost-ray",
-  "version": "1.0.0",
-  "title": "مكتبة xgboost_ray — مكتبة examples للغة APL للغة APL",
-  "description": "مكتبة examples للغة APL. كلمات عربية للغة APL تلف حزمة examples.",
-  "entry": "xgboost_ray_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "xgboost-ray"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "xgboost_ray"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-xgboost_ray"
+ "name": "xgboost_ray",
+ "package": "xgboost-ray",
+ "version": "1.0.0",
+ "title": "مكتبة xgboost_ray للغة APL",
+ "description": "مكتبة examples للغة APL. كلمات عربية للغة APL تلف حزمة examples.",
+ "entry": "xgboost_ray_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "xgboost-ray"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "xgboost_ray"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-xgboost_ray"
 }
